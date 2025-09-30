@@ -1,0 +1,26 @@
+# Unity generated
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+
+# Visual Studio / IDE specific
+/.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Build folders (if you have them)
+/Builds/
+/Build/
+
+# Runtime generated
+RuntimeActionBindings.json
